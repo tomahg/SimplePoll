@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="server-view">
+  <main class="container">
+    <h1 id="question-title">Spørsmål 1</h1>
+    <section class="options" id="options">
+      <div class="option-row" data-option="1">
+        <span class="option-label">Alternativ 1</span>
+        <div class="bar-container">
+          <div class="bar"></div>
+        </div>
+        <span class="count">0</span>
+      </div>
+      <div class="option-row" data-option="2">
+        <span class="option-label">Alternativ 2</span>
+        <div class="bar-container">
+          <div class="bar"></div>
+        </div>
+        <span class="count">0</span>
+      </div>
+      <div class="option-row" data-option="3">
+        <span class="option-label">Alternativ 3</span>
+        <div class="bar-container">
+          <div class="bar"></div>
+        </div>
+        <span class="count">0</span>
+      </div>
+      <div class="option-row" data-option="4">
+        <span class="option-label">Alternativ 4</span>
+        <div class="bar-container">
+          <div class="bar"></div>
+        </div>
+        <span class="count">0</span>
+      </div>
+    </section>
+    <section class="status">
+      <div id="voter-count">0 / 4 stemmer registrert</div>
+      <div class="connection-status" id="connection-status"></div>
+    </section>
+    <section class="navigation">
+      <button id="prev-question" type="button">← Forrige</button>
+      <button id="next-question" type="button">Neste →</button>
+    </section>
+  </main>
+  <script src="server.js"></script>
+</body>
+</html>
